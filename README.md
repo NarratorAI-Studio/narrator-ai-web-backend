@@ -12,9 +12,17 @@ This project is useful for movie commentary, short-drama commentary, plot recaps
 
 Companion frontend repository: [NarratorAI-Studio/narrator-ai-web](https://github.com/NarratorAI-Studio/narrator-ai-web).
 
-## Demo
+## Official Website and API Access
 
-A hosted demo of the full web experience is available at **https://app.jieshuo.cn/**.
+This project supports self-hosting and integration with
+the official NarratorAI API for script generation,
+intelligent video editing, and video composition.
+
+- Official Website: https://jieshuo.cn/
+- API Documentation: https://docs.jieshuo.cn/
+- Request an API Key: https://jieshuo.cn/contact
+
+The source code is open source. API access requires separate activation.
 
 ## Screenshots
 
